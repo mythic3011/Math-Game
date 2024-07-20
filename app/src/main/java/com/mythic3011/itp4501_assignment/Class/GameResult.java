@@ -1,4 +1,4 @@
-package com.mythic3011.itp4501_assignment;
+package com.mythic3011.itp4501_assignment.Class;
 
 /**
  * Represents the result of a game, including details such as the game's ID, play date and time,

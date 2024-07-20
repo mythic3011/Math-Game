@@ -1,4 +1,4 @@
-package com.mythic3011.itp4501_assignment;
+package com.mythic3011.itp4501_assignment.Class;
 
 import android.content.ContentValues;
 import android.content.Context;
