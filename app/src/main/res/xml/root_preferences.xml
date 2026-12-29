@@ -2,40 +2,40 @@
 <PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
     <PreferenceCategory app:title="@string/appearance_settings">
         <ListPreference
-            app:key="theme"
+            app:key="@string/preference_theme"
             app:title="@string/theme_title"
             app:entries="@array/theme_options"
             app:entryValues="@array/theme_values"
-            app:defaultValue="system"
+            app:defaultValue="@string/default_theme"
             app:useSimpleSummaryProvider="true"/>
 
         <ListPreference
-            app:key="language"
+            app:key="@string/preference_language"
             app:title="@string/language_title"
             app:entries="@array/language_options"
             app:entryValues="@array/language_values"
-            app:defaultValue="en"
+            app:defaultValue="@string/default_language"
             app:useSimpleSummaryProvider="true"/>
     </PreferenceCategory>
 
     <PreferenceCategory app:title="@string/game_settings">
         <SwitchPreferenceCompat
-            app:key="notifications"
+            app:key="@string/preference_notifications"
             app:title="@string/notifications_title"
             app:summary="@string/notifications_summary"
-            app:defaultValue="true"/>
+            app:defaultValue="@bool/default_preference_enabled"/>
 
         <SwitchPreferenceCompat
-            app:key="sound"
+            app:key="@string/preference_sound"
             app:title="@string/sound_title"
             app:summary="@string/sound_summary"
-            app:defaultValue="true"/>
+            app:defaultValue="@bool/default_preference_enabled"/>
 
         <SwitchPreferenceCompat
-            app:key="vibration"
+            app:key="@string/preference_vibration"
             app:title="@string/vibration_title"
             app:summary="@string/vibration_summary"
-            app:defaultValue="true"/>
+            app:defaultValue="@bool/default_preference_enabled"/>
     </PreferenceCategory>
 
     <PreferenceCategory app:title="@string/data_management">

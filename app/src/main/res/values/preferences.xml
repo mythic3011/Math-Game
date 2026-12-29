@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="preference_theme" translatable="false">theme</string>
+    <string name="preference_language" translatable="false">language</string>
+    <string name="preference_sound" translatable="false">sound</string>
+    <string name="preference_vibration" translatable="false">vibration</string>
+    <string name="preference_notifications" translatable="false">notifications</string>
+    <string name="default_theme" translatable="false">system</string>
+    <string name="default_language" translatable="false">en</string>
+    <bool name="default_preference_enabled">true</bool>
+</resources>

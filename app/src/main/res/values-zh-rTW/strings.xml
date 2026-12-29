@@ -37,6 +37,7 @@
     <string name="vibration_enabled">震動已啟用</string>
     <string name="vibration_disabled">震動已禁用</string>
     <string name="database_not_found">未找到數據庫文件</string>
+    <string name="database_init_error">無法開啟本機資料庫</string>
     <string name="export_success">數據庫導出成功</string>
     <string name="export_error">導出數據庫時出錯：%1$s</string>
     <string name="import_success">數據庫導入成功</string>
@@ -88,14 +89,12 @@
     <string name="vibration_summary">啟用震動以在遊戲結束時震動</string>
 
     <string name="question_number">問題 %1$d/%2$d</string>
-    <string name="question_format">%1$d %2$s %3$d</string>
     <string name="addition_question">%1$d + %2$d</string>
     <string name="subtraction_question">%1$d - %2$d</string>
     <string name="enter_answer">請輸入您的答案</string>
     <string name="correct">正確！</string>
     <string name="incorrect">錯誤。正確答案是 %1$d</string>
     <string name="score">得分：%1$d/%2$d</string>
-    <string name="time_format">%02d:%02d</string>
     <string name="game_paused">遊戲暫停</string>
     <string name="continue_game">繼續</string>
     <string name="end_game">結束遊戲</string>

@@ -39,6 +39,7 @@
     <string name="vibration_enabled">Vibration enabled</string>
     <string name="vibration_disabled">Vibration disabled</string>
     <string name="database_not_found">Database file not found</string>
+    <string name="database_init_error">Could not open the local database</string>
     <string name="export_success">Database exported successfully</string>
     <string name="export_error">Error exporting database: %1$s</string>
     <string name="import_success">Database imported successfully</string>
@@ -92,14 +93,12 @@
 
     <!-- GameActivity Strings -->
     <string name="question_number">Question %1$d/%2$d</string>
-    <string name="question_format">%1$d %2$s %3$d</string>
     <string name="addition_question">%1$d + %2$d</string>
     <string name="subtraction_question">%1$d - %2$d</string>
     <string name="enter_answer">Please enter your answer</string>
     <string name="correct">Correct!</string>
     <string name="incorrect">Incorrect. The correct answer is %1$d</string>
     <string name="score">Score: %1$d/%2$d</string>
-    <string name="time_format">%02d:%02d</string>
     <string name="continue_game">Continue</string>
     <string name="end_game">End Game</string>
     <string name="game_over">Game Over</string>

@@ -37,6 +37,7 @@
     <string name="vibration_enabled">振動が有効になりました</string>
     <string name="vibration_disabled">振動が無効になりました</string>
     <string name="database_not_found">データベースファイルが見つかりません</string>
+    <string name="database_init_error">ローカルデータベースを開けませんでした</string>
     <string name="export_success">データベースのエクスポートに成功しました</string>
     <string name="export_error">データベースのエクスポート中にエラーが発生しました：%1$s</string>
     <string name="import_success">データベースのインポートに成功しました</string>
@@ -87,14 +88,12 @@
     <string name="sound_summary">ゲーム終了時にサウンドを再生する</string>
     <string name="vibration_summary">ゲーム終了時に振動する</string>
     <string name="question_number">問題 %1$d/%2$d</string>
-    <string name="question_format">%1$d %2$s %3$d</string>
     <string name="addition_question">%1$d + %2$d</string>
     <string name="subtraction_question">%1$d - %2$d</string>
     <string name="enter_answer">答えを入力してください</string>
     <string name="correct">正解！</string>
     <string name="incorrect">不正解。正解は %1$d です</string>
     <string name="score">スコア：%1$d/%2$d</string>
-    <string name="time_format">%02d:%02d</string>
     <string name="game_paused">ゲーム一時停止</string>
     <string name="continue_game">続ける</string>
     <string name="end_game">ゲーム終了</string>
