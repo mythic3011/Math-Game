@@ -2,7 +2,7 @@
 
 ## Build
 
-Use JDK 17, Android SDK Platform 34 and the checked-in Gradle wrapper. Place your Firebase Android configuration at `app/google-services.json`. Do not commit that file. The CI workflow receives its configuration through the `GOOGLE_SERVICES_JSON` repository secret.
+Use JDK 17, Android SDK Platform 34 and the checked-in Gradle wrapper. Place your Firebase Android configuration at `app/google-services.json`. Do not commit that file. Branches and pull requests use an offline placeholder client for lint, tests and APK compilation. Their artifacts are labelled `offline-ci-apk` and are never published as releases. Tag builds require the real `GOOGLE_SERVICES_JSON` repository secret.
 
 ```sh
 ./gradlew --no-daemon assembleDebug
