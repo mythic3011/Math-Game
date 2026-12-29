@@ -1,53 +1,31 @@
-# Math Game (ITP4501 Assignment)
+# Math Game
 
-[![Java](https://img.shields.io/badge/Java-1.8-blue)](https://adoptium.net/)
-[![Android](https://img.shields.io/badge/Platform-Android_SDK_34-3DDC84?logo=android&logoColor=white)](https://developer.android.com/)
-[![Firebase APM](https://img.shields.io/badge/APM-Firebase-FFCA28?logo=firebase&logoColor=black)](https://firebase.google.com/)
-[![SQLite](https://img.shields.io/badge/Database-SQLite-003B57?logo=sqlite&logoColor=white)](https://sqlite.org/)
+A native Android arithmetic game written in Java. Play timed quizzes, review local scores and manage backups from the app.
 
-Math Game is a lightweight, fully-featured educational Android application designed to test your arithmetic skills through quick and engaging quizzes. Built natively in Java, this app is the coursework assignment for the ITP4501 module.
+## Preview
 
-## Achievements & Impact
+<a href="docs/media/menu.png"><img src="docs/media/menu.png" alt="Math Game main menu" width="210"></a>
+<a href="docs/media/question.png"><img src="docs/media/question.png" alt="Timed arithmetic question" width="210"></a>
 
-- **Academic Excellence**: Achieved the highest mark in class for this subject, recognised for an enterprise-grade implementation that extended well beyond standard course requirements.
-- **Enterprise Observability**: Designed and developed this interactive mobile application by implementing a robust Application Performance Monitoring (APM) pipeline via Firebase Analytics and Crashlytics. Engineered real-time telemetry to capture user behaviour metrics and automate crash reporting, significantly reducing incident response and mean time to resolution (MTTR).
-- **Data Privacy & Portability**: Architected secure local and cloud data management workflows with data export/import functionalities aligned to modern Data Portability and user privacy standards, ensuring full user control over their personal data footprint.
+<video controls width="360" src="docs/media/round.mp4">
+  <track kind="captions" src="docs/media/round.vtt" srclang="en" label="English">
+</video>
 
-## Features
+[Watch the gameplay recording](docs/media/round.mp4) · [English captions](docs/media/round.vtt)
 
-- **Interactive Math Quizzes**: Play games of 10 questions ranging across Addition, Subtraction, Multiplication, and Division.
-- **Scoring & Timers**: The app tracks your score (out of 10) along with the elapsed time down to the second, rewarding both accuracy and speed.
-- **Local Records Management**: Save your game results directly onto your device using a robust local SQLite Database.
-- **Rankings**: View your past scores in the 'Ranking' section to track performance over time. _(Cloud server syncing is planned for future implementations)._
-- **Customizable App Settings**:
-  - **Themes**: Switch between Light, Dark, and System Default themes.
-  - **Multi-language Support**: Experience the app in English, Traditional Chinese (zh-TW), Simplified Chinese (zh-CN), or Japanese (ja).
-  - **Device Feedback**: Toggle in-game sounds and vibration effects according to your preferences.
-- **Data Export & Import**: Backup and restore your local saves easily.
-- **Analytics & Crashlytics**: Integrated with Firebase for app usage insights, crash reporting, and stability analytics.
+The recording shows the menu, a correct answer and the next question on an isolated Android emulator.
 
-## How to Play
+## Get started
 
-1. Open the app and tap **Start Game** from the main menu.
-2. You will be prompted with **10 randomized math questions** sequentially.
-3. Compute the answer and use the on-screen inputs to submit it quickly.
-4. After completing the final question, you are presented with your total accuracy and duration.
-5. Choose to enter your name and **Save Result** to log your progress historically.
+1. Install JDK 17 and Android SDK Platform 34, then open the project in Android Studio.
+2. Provide your own Firebase configuration at `app/google-services.json`. The file is ignored by Git.
+3. Sync Gradle and run `./gradlew assembleDebug`, or launch the app on an Android API 30 or newer emulator.
 
-## Project Structure
+## Navigation
 
-- **Language / Toolkit**: Java, Android SDK (Min SDK 30, Target SDK 34)
-- **UI Mechanism**: XML Layouts with ViewBinding enabled.
-- **Database**: SQLite (managed with `SQLiteOpenHelper` via `DatabaseHelper`).
-- **Build System**: Gradle (Kotlin DSL).
+- [Development and configuration](docs/development.md) covers builds, app settings, backups and the offline smoke check.
+- [Android CI](.github/workflows/android.yml) defines the verification and build jobs.
 
-## Installation and Run
+## License
 
-1. Clone or download this repository.
-2. Open the project folder `Math-Game` in **Android Studio**.
-3. Allow Gradle to sync and download the necessary dependencies (such as AndroidX and Firebase).
-4. Run the application via the standard run process onto an Android emulator or a physical Android device (API 30+ recommended).
-
-## License and Credits
-
-Developed by **Mythic3011** as an academic assignment. All rights reserved.
+This was an academic assignment. All rights reserved.
